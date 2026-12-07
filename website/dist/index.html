@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>FedDyn without its linear term: an MNIST ablation</title>
+  <meta name="description" content="An independent check of one FedDyn MNIST result and an ablation that removes its linear drift term.">
+  <script type="module" crossorigin src="/feddyn-linear-term-ablation/assets/main-BmxL_6eY.js"></script>
+  <link rel="stylesheet" crossorigin href="/feddyn-linear-term-ablation/assets/main-CdSZy-QV.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent study of FedDyn, MNIST row of Table 2</p>
+  </header>
+  <main id="main">
+    <section class="opening" aria-labelledby="question">
+      <h1 id="question">Does FedDyn's linear drift term drive its speedup on MNIST?</h1>
+      <div class="split">
+        <div class="half">
+          <h2>The paper: MNIST, 100 clients, 10% participation, Dirichlet 0.3</h2>
+          <p>FedDyn adds a per-client regularizer so that each client's local optimum lines up with the global one. In Table 2 it reached 97.2% test accuracy in <span class="fig">37</span> rounds, against <span class="fig">76</span> for FedAvg.</p>
+          <p>Our reimplementation, development seed 0, same setting: FedDyn <span class="fig">37</span> rounds, FedAvg <span class="fig">74</span>.</p>
+        </div>
+        <div class="half">
+          <h2>Our ablation: same setting, seeds 1 to 5</h2>
+          <p>We kept FedDyn's proximal term, alpha 0.01 and 50 local epochs, and removed only the linear term (we call this prox50). On 5 of 5 seeds it needed more rounds to reach 97.2%: <span class="fig">48, 60, 45, 54</span> and <span class="fig">55</span> more. Median <span class="fig">54</span>, one-sided sign test p = 0.031.</p>
+          <p>Control: FedAvg took 71 to 80 rounds and FedDyn 29 to 40, so the ablation was also slower than plain FedAvg.</p>
+        </div>
+      </div>
+      <p class="action"><a class="button" href="#inspector">Inspect one seed</a></p>
+    </section>
+
+    <section id="inspector" class="inspector" aria-labelledby="inspector-title" tabindex="-1">
+      <h2 id="inspector-title">Seed inspector: MNIST, 100 clients, 10% participation, Dirichlet 0.3, seeds 1 to 5</h2>
+      <p class="lede">Pick a seed to see the test accuracy of the three methods round by round, where each one first reached 97.2%, and the saved files behind it. Export the comparison as a record that a bundled checker verifies.</p>
+      <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+      <div id="error" hidden>
+        <p>The saved results could not be loaded. Check the connection and try again.</p>
+        <button id="retry" type="button">Retry</button>
+      </div>
+      <div id="app" hidden></div>
+    </section>
+
+    <section class="details" aria-labelledby="details-title">
+      <h2 id="details-title">Method, reproduction and limits</h2>
+
+      <details>
+        <summary>What the paper set out to do</summary>
+        <p>Federated learning trains one model across many clients that never share their data. When client data differ, as with label skew, each client's local training pulls toward its own optimum and the average drifts. FedDyn (Acar, Zhao, Matas Navarro, Mattina, Whatmough and Saligrama, arXiv 2111.04263v2) changes each client's local objective every round so that, at a fixed point, local and global optima agree. The MNIST row of Table 2 counts the rounds each method needs before test accuracy first reaches 97.2%.</p>
+      </details>
+
+      <details>
+        <summary>The method in plain terms</summary>
+        <p>Each client minimizes its own loss plus two added terms. A linear term, built from the gradient the client returned last time it took part, cancels the direction in which that client has been pulling. A proximal term, weighted by alpha, keeps the new model close to the current server model. The server averages the returned models and adds a correction that tracks the same drift.</p>
+        <p>prox50 keeps the proximal term at FedDyn's alpha 0.01 and 50 local epochs and drops the linear term and the matching server correction. Everything else is the same: data, seeds, participation draws and local epochs.</p>
+      </details>
+
+      <details>
+        <summary>What we reproduced, and how close it came</summary>
+        <p>Setting: MNIST, 100 clients, 10% participation, Dirichlet 0.3 label skew, development seed 0. Our own reimplementation of the authors' MIT-licensed code (commit 48a19fa) reached 97.2% in 37 rounds for FedDyn and 74 for FedAvg; the paper reports 37 and 76. Our partitions differ from the paper's because its seed is not stated. Label: actual local execution.</p>
+      </details>
+
+      <details>
+        <summary>The extension on seeds 1 to 5, and its result</summary>
+        <p>Hypothesis, sealed before the run: removing the linear term raises the rounds to 97.2% on every cohort seed by more than the preregistered margin. Result: increases of 48, 60, 45, 54 and 55 rounds on 5 of 5 seeds, median 54, p = 0.031, verdict supports. FedAvg needed 45, 44, 40, 41 and 45 more rounds than FedDyn on the same seeds, the same ordering as the paper's 76 vs 37.</p>
+        <p>Model choice: rounds are counted on the active-client average, the model the authors' code reports. On 2 of 5 seeds the FedDyn server model reached 97.2% at a different round (seed 1: 34 vs 33, seed 5: 34 vs 31).</p>
+      </details>
+
+      <details>
+        <summary>What failed on seed 2, and how it was handled</summary>
+        <p>One FedDyn run (seed 2) hit the 3,600 s timeout while other jobs shared the machine. A documented amendment reran it with the same command and a 14,400 s timeout; it reached 97.2% at round 29. Without that rerun, counting the timeout as censored, the verdict is inconclusive (p = 0.1875). Both analyses are kept, and the supporting verdict depends on accepting the amendment.</p>
+      </details>
+
+      <details>
+        <summary>Checks on these results</summary>
+        <p>An independent validator that imports none of the producing code passed 96 of 96 checks and rejected 5 of 5 planted corruptions. A clean rerun of 2 of 15 method-seed pairs matched exactly on every per-round accuracy; the other 13 were not rerun.</p>
+      </details>
+
+      <details>
+        <summary>Limits of this study</summary>
+        <p>MNIST only, 100 clients, 10% participation, Dirichlet 0.3, alpha 0.01, 50 local epochs. CIFAR, EMNIST-L, the 98.2% target and FedProx tuned at its own settings were not run. prox50 uses settings tuned for FedDyn, so this isolates the linear term at fixed settings and does not compare tuned methods. Five seeds give the direction, not an interval on the size of the effect.</p>
+      </details>
+
+      <details>
+        <summary>Sources and licenses</summary>
+        <ul>
+          <li>Paper: Federated Learning Based on Dynamic Regularization, arXiv 2111.04263v2, <a href="https://arxiv.org/abs/2111.04263">arxiv.org/abs/2111.04263</a></li>
+          <li>Authors' code: <a href="https://github.com/alpemreacar/FedDyn">github.com/alpemreacar/FedDyn</a> at commit 48a19fa, MIT license. This site's runs use our own reimplementation, not that code.</li>
+          <li>Data: MNIST (Yann LeCun and Corinna Cortes), downloaded through torchvision.</li>
+          <li>Design review used the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Federated Learning Based on Dynamic Regularization (FedDyn); not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/feddyn-linear-term-ablation">Source and supplied research evidence</a></p></body>
+</html>

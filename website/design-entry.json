@@ -1,0 +1,9 @@
+{
+ "slug": "feddyn-linear-term-ablation",
+ "institution": "Boston University",
+ "area": "federated learning: dynamic regularization against client drift",
+ "accent": "#c46a86",
+ "type_pairing": "Charter headings / Gill Sans text / Menlo figures",
+ "archetype": "server round log split: question and the paper's result left, our ablation right, one seed inspector below",
+ "signature": "cut marks: each method's accuracy trace ends at a short vertical cut on the 97.2% line at the round it first reaches it, the cut labelled with that round"
+}

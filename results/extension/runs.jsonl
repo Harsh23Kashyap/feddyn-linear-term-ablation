@@ -1,0 +1,15 @@
+{"method": "feddyn", "seed": 1, "cap": 100, "returncode": 0, "seconds": 1063.812, "result": {"method": "feddyn", "seed": 1, "rounds_to_target_avg": 33, "rounds_to_target_server": 34}}
+{"method": "prox50", "seed": 1, "cap": 100, "returncode": 0, "seconds": 743.421, "result": {"method": "prox50", "seed": 1, "rounds_to_target_avg": 81, "rounds_to_target_server": 81}}
+{"method": "fedavg", "seed": 1, "cap": 150, "returncode": 0, "seconds": 289.216, "result": {"method": "fedavg", "seed": 1, "rounds_to_target_avg": 78, "rounds_to_target_server": 78}}
+{"method": "feddyn", "seed": 2, "cap": 100, "returncode": null, "seconds": 3600.039, "result": null}
+{"method": "prox50", "seed": 2, "cap": 100, "returncode": 0, "seconds": 3112.931, "result": {"method": "prox50", "seed": 2, "rounds_to_target_avg": 89, "rounds_to_target_server": 89}}
+{"method": "fedavg", "seed": 2, "cap": 150, "returncode": 0, "seconds": 1295.194, "result": {"method": "fedavg", "seed": 2, "rounds_to_target_avg": 73, "rounds_to_target_server": 73}}
+{"method": "feddyn", "seed": 3, "cap": 100, "returncode": 0, "seconds": 131.604, "result": {"method": "feddyn", "seed": 3, "rounds_to_target_avg": 40, "rounds_to_target_server": 40}}
+{"method": "prox50", "seed": 3, "cap": 100, "returncode": 0, "seconds": 263.604, "result": {"method": "prox50", "seed": 3, "rounds_to_target_avg": 85, "rounds_to_target_server": 85}}
+{"method": "fedavg", "seed": 3, "cap": 150, "returncode": 0, "seconds": 61.743, "result": {"method": "fedavg", "seed": 3, "rounds_to_target_avg": 80, "rounds_to_target_server": 80}}
+{"method": "feddyn", "seed": 4, "cap": 100, "returncode": 0, "seconds": 105.324, "result": {"method": "feddyn", "seed": 4, "rounds_to_target_avg": 30, "rounds_to_target_server": 30}}
+{"method": "prox50", "seed": 4, "cap": 100, "returncode": 0, "seconds": 283.313, "result": {"method": "prox50", "seed": 4, "rounds_to_target_avg": 84, "rounds_to_target_server": 84}}
+{"method": "fedavg", "seed": 4, "cap": 150, "returncode": 0, "seconds": 39.062, "result": {"method": "fedavg", "seed": 4, "rounds_to_target_avg": 71, "rounds_to_target_server": 71}}
+{"method": "feddyn", "seed": 5, "cap": 100, "returncode": 0, "seconds": 155.174, "result": {"method": "feddyn", "seed": 5, "rounds_to_target_avg": 31, "rounds_to_target_server": 34}}
+{"method": "prox50", "seed": 5, "cap": 100, "returncode": 0, "seconds": 330.998, "result": {"method": "prox50", "seed": 5, "rounds_to_target_avg": 86, "rounds_to_target_server": 86}}
+{"method": "fedavg", "seed": 5, "cap": 150, "returncode": 0, "seconds": 107.545, "result": {"method": "fedavg", "seed": 5, "rounds_to_target_avg": 76, "rounds_to_target_server": 76}}

@@ -1,0 +1,46 @@
+{
+ "label": "clean rerun (partial: 2 of 15 method-seed pairs)",
+ "environment": "same locked venv (environment/.venv from uv.lock, no rebuild); python -B, PYTHONDONTWRITEBYTECODE=1, fresh empty PYTHONPYCACHEPREFIX, TORCH_HOME and XDG_CACHE_HOME",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python -B ./scripts/rerun_clean.py fedavg:1 feddyn:1"
+ ],
+ "output_dir": "results/rerun-clean/",
+ "pairs_rerun": [
+  "fedavg:1",
+  "feddyn:1"
+ ],
+ "pairs_not_rerun": [
+  "prox50:1",
+  "feddyn:2",
+  "prox50:2",
+  "fedavg:2",
+  "feddyn:3",
+  "prox50:3",
+  "fedavg:3",
+  "feddyn:4",
+  "prox50:4",
+  "fedavg:4",
+  "feddyn:5",
+  "prox50:5",
+  "fedavg:5"
+ ],
+ "not_rerun_command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python -B ./scripts/rerun_clean.py prox50:1 feddyn:2 prox50:2 fedavg:2 feddyn:3 prox50:3 fedavg:3 feddyn:4 prox50:4 fedavg:4 feddyn:5 prox50:5 fedavg:5",
+ "compared": [
+  "fedavg:1.rounds_to_target_avg",
+  "fedavg:1.rounds_to_target_server",
+  "fedavg:1.per_round[round,n_active,acc_avg,acc_server]",
+  "feddyn:1.rounds_to_target_avg",
+  "feddyn:1.rounds_to_target_server",
+  "feddyn:1.per_round[round,n_active,acc_avg,acc_server]"
+ ],
+ "excluded_fields": [
+  "seconds (wall time)"
+ ],
+ "tolerances": {
+  "rounds_to_target": "exact (same machine and torch build, PROTOCOL.md Rerun tolerance)",
+  "per-round acc_avg, acc_server, n_active": "exact"
+ },
+ "matched": true,
+ "differences": [],
+ "scope_note": "matched covers only pairs_rerun; the other pairs were not rerun within the stage time box"
+}

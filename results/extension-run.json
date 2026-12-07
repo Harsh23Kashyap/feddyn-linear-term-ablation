@@ -1,0 +1,39 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_extension.py",
+ "started": "2026-12-01T23:24:33Z",
+ "finished": "2026-12-02T02:50:00Z",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension/runs.jsonl",
+  "results/extension/summary.json",
+  "results/extension-amendment-1/runs.jsonl",
+  "results/extension-amendment-1/summary-combined.json",
+  "results/extension-amendment-1/analysis-primary.json",
+  "results/extension-amendment-1/analysis-sealed-run-only.json"
+ ],
+ "receipts": 16,
+ "receipts_detail": "15 in results/extension/ (one per method and seed; feddyn seed 2 timed out at 3600 s, kept), 1 in results/extension-amendment-1/ (feddyn seed 2 rerun, AMENDMENT-1.md)",
+ "amendment_command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/amend1_rerun.py rerun feddyn:2",
+ "amendment_exit_code": 0,
+ "analysis_commands": [
+  "environment/.venv/bin/python scripts/amend1_rerun.py combine",
+  "environment/.venv/bin/python scripts/analyze.py results/extension-amendment-1/summary-combined.json",
+  "environment/.venv/bin/python scripts/analyze.py results/extension/summary.json"
+ ],
+ "primary_result": {
+  "diffs_prox50_minus_feddyn": [
+   48,
+   60,
+   45,
+   54,
+   55
+  ],
+  "median_diff": 54,
+  "n_beyond_margin": "5 of 5",
+  "sign_test_p_one_sided": 0.03125,
+  "verdict": "supports hypothesis (ablation slower on every seed)"
+ },
+ "sealed_rows_only_verdict": "inconclusive (feddyn seed 2 timeout counted as censored, D = -12)",
+ "note": "started is when the job queued for the heavy lock; the first call began about 13 minutes later. Wall time per round varied from about 3 s to over 100 s with other packages' heavy jobs on the machine."
+}

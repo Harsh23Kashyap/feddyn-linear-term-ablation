@@ -1,0 +1,1 @@
+[{"method": "feddyn", "seed": 0, "max_rounds": 60, "returncode": 0, "seconds": 322.275, "result": {"method": "feddyn", "seed": 0, "rounds_to_target_avg": 37, "rounds_to_target_server": 37}}, {"method": "fedavg", "seed": 0, "max_rounds": 120, "returncode": 0, "seconds": 130.423, "result": {"method": "fedavg", "seed": 0, "rounds_to_target_avg": 74, "rounds_to_target_server": 74}}]

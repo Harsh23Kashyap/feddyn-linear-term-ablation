@@ -1,0 +1,4 @@
+# Structural numbers that are not results
+2111.04263
+2111
+4.0

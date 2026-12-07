@@ -1,0 +1,2 @@
+{"method": "fedavg", "seed": 1, "cmd": ["./environment/.venv/bin/python", "-B", "./src/fedsim.py", "fedavg", "1", "150", "stop"], "returncode": 0, "seconds": 63.4, "stderr_tail": ""}
+{"method": "feddyn", "seed": 1, "cmd": ["./environment/.venv/bin/python", "-B", "./src/fedsim.py", "feddyn", "1", "100", "stop"], "returncode": 0, "seconds": 119.6, "stderr_tail": ""}

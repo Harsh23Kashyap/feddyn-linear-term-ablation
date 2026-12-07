@@ -1,0 +1,603 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/progress-fedavg-seed1.jsonl": "5371b4fdd63e3338562f8c574f96a210eb4c1f7dbac99effa2a3ec2018961cef",
+  "results/extension/progress-fedavg-seed2.jsonl": "82435492e33c2748205d4b249bae80dc11e27e1762d76144611b77c2a4f1c07c",
+  "results/extension/progress-fedavg-seed3.jsonl": "01f89503ff8bc230394ec132644bfe9dbadc52657b298f601f4f0430eca9849a",
+  "results/extension/progress-fedavg-seed4.jsonl": "7e64d1b909dd7021353f3fa78bdee171f2e4be7af1c47f12900cf8c8aea50a4d",
+  "results/extension/progress-fedavg-seed5.jsonl": "3aa021917a6bab99a49745987d9e1b798ad5752206bc75aa27e96a58d59dbe34",
+  "results/extension/progress-feddyn-seed1.jsonl": "d437dae21c64cef5312a0595f14b7e3980ceba9ab401d661d22cb88e64619c76",
+  "results/extension/progress-feddyn-seed2.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/extension/progress-feddyn-seed3.jsonl": "c3c5a5ba77c87324ec0ad70db41f7bf77689a149ae574992a0b10dbfd9654ea5",
+  "results/extension/progress-feddyn-seed4.jsonl": "1292c85182c25ddc9cffebb8b6f36c1eb7ac7f411d513764b045cd66f3feba8f",
+  "results/extension/progress-feddyn-seed5.jsonl": "d6ec0deb11a8e4d7eb9f99a470f8b8fc9f7f4c87cf0b3ec78696f1d996a4e1a1",
+  "results/extension/progress-prox50-seed1.jsonl": "81621fa2f4d05ecc3563819bcd67fef0787c64384bf1a788caaba61e9a3fe6c1",
+  "results/extension/progress-prox50-seed2.jsonl": "f7e0d0368941140869ec27cec48de78dc0b5602b7a39ad54c95d6d5d32c5e329",
+  "results/extension/progress-prox50-seed3.jsonl": "c6136447d8526e9d2e66546f6db609f91f91346279fc6f6fd1c946677e6af241",
+  "results/extension/progress-prox50-seed4.jsonl": "f0bacfbdb899adf616d6f6e73079d89b078b4276ee9cd53b5119f17b58b3db4d",
+  "results/extension/progress-prox50-seed5.jsonl": "7104960db5cf996e87755f6ce08338fbad708b783408164fc52d3c82e9ffb719",
+  "results/extension/receipt-fedavg-seed1.json.gz": "c8346fbc78ebdeded7431fb4da4695b6e45338941a6ebb1ddea0528e5284233c",
+  "results/extension/receipt-fedavg-seed2.json.gz": "2bcc969646d46fc7f3353584d477b6f1c3cc972fbed0bae4c76557e170458624",
+  "results/extension/receipt-fedavg-seed3.json.gz": "07985c766725b43dd2ec20c0669814b80606ccbb607f38b29c807bea99343e2d",
+  "results/extension/receipt-fedavg-seed4.json.gz": "5d1daf2fddc9036416ce165d41575a3505841f2ce01327ba5aa3ad3d4239658d",
+  "results/extension/receipt-fedavg-seed5.json.gz": "c99d3c0bc5f91451ce7f1ae91b54ed113630daa53d2509204ea8da74a1f64d79",
+  "results/extension/receipt-feddyn-seed1.json.gz": "2e4c1200dabc09ab66d01a992f6af61baa6b1a92191bbefb8174882b2adff4da",
+  "results/extension/receipt-feddyn-seed2.json.gz": "583ad2d454041d681bdaf73fe157a8385000ad627b31e6a078e4ea385f6fd564",
+  "results/extension/receipt-feddyn-seed3.json.gz": "96e55e0d81eb345e7b74f353072e67978567e27d55b69bffbf7a959fc8807885",
+  "results/extension/receipt-feddyn-seed4.json.gz": "8f0335220aba48f03ee616b77c76e753f30441d44f767077b2830d2614e5b818",
+  "results/extension/receipt-feddyn-seed5.json.gz": "278cda5ae7b663d6b97b18146a316181ea307ec19bc60975dead6e934714f237",
+  "results/extension/receipt-prox50-seed1.json.gz": "cc098ab4ec4b1bfdb4c0868d2d100777b51da85f4974105673a9cea9578c567a",
+  "results/extension/receipt-prox50-seed2.json.gz": "7d4ab986d55f758b4a14ff0a908d60e36eb2f89789937a7f8e6cd7a90d2d7aa2",
+  "results/extension/receipt-prox50-seed3.json.gz": "2f597762977544fd27283a6c0372efa5cc2f9f24a40723980bbefade60b0dba2",
+  "results/extension/receipt-prox50-seed4.json.gz": "bc9a2ffcc76e84b6226a238ed4b763b90e61f31ff31abb1aab0f625bea120cff",
+  "results/extension/receipt-prox50-seed5.json.gz": "3ab92bdd37fa68011a04325d4ec0d25644f245f1a3a967e6c1464d0275a71dd8",
+  "results/extension/runs.jsonl": "eca48977409ff4fff46ce3c4d613385d5194d30cf128af4eca87f0521f16e19b",
+  "results/extension/summary.json": "5fa0512e82e1d4aabbbed755480f46dbfcce47ec2cb76cc4503ebb5a0a6d0501",
+  "results/extension-amendment-1/analysis-primary.json": "d700462c4db24878efd3ef3f5172e96eec8f5dde627eb691f8dde2e7769ae053",
+  "results/extension-amendment-1/analysis-sealed-run-only.json": "c85bf2573ffaf23167747f144d10e55282869ea5a9ef0c55ede8d328a88fa058",
+  "results/extension-amendment-1/progress-feddyn-seed2.jsonl": "2b0bf85de14a0504f5bd74ce75287e449e5ea8dae0d33dd781a9c4c9932680eb",
+  "results/extension-amendment-1/receipt-feddyn-seed2.json.gz": "de73ca976038305b7ca9c15ff6fc15cf250ccb40b33c73b5b5d6bd095b596c97",
+  "results/extension-amendment-1/runs.jsonl": "bcba59a50d361ee07e820696139899034e777ce4edd43191e6bcf9ad5ddd8340",
+  "results/extension-amendment-1/summary-combined.json": "7dd8c68fdfada06586114b715c81dccfd7056aa8ec8f0e627618636de239474f",
+  "results/freeze.json": "4b654c879e8536951e791e4f877e6470df07c5e954faf3aaa76308eed209e7ab",
+  "results/extension-run.json": "f4ca3f9613abaf74d3a1dda692020f574874fec04fbc55cba913d81a115561aa",
+  "src/fedsim.py": "a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "src/fedsim.py on disk equals sealed hash",
+   "ok": true,
+   "detail": "a070992ac12dd829"
+  },
+  {
+   "name": "sealed directory has exactly the 15 cohort pairs (seeds 1 to 5, no seed 0)",
+   "ok": true,
+   "detail": "15 pairs"
+  },
+  {
+   "name": "amendment directory holds only feddyn seed 2",
+   "ok": true,
+   "detail": "[('feddyn', 2)]"
+  },
+  {
+   "name": "feddyn seed 1: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "feddyn 1 100 stop"
+  },
+  {
+   "name": "feddyn seed 1: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "feddyn seed 1: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "feddyn seed 1: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "34 rounds"
+  },
+  {
+   "name": "feddyn seed 1: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 33 server 34; reported 33 34"
+  },
+  {
+   "name": "feddyn seed 2: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "feddyn 2 100 stop"
+  },
+  {
+   "name": "feddyn seed 2: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "feddyn seed 2: receipt stdout equals progress file (failed call)",
+   "ok": true,
+   "detail": "returncode None"
+  },
+  {
+   "name": "feddyn seed 3: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "feddyn 3 100 stop"
+  },
+  {
+   "name": "feddyn seed 3: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "feddyn seed 3: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "feddyn seed 3: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "40 rounds"
+  },
+  {
+   "name": "feddyn seed 3: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 40 server 40; reported 40 40"
+  },
+  {
+   "name": "feddyn seed 4: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "feddyn 4 100 stop"
+  },
+  {
+   "name": "feddyn seed 4: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "feddyn seed 4: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "feddyn seed 4: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "30 rounds"
+  },
+  {
+   "name": "feddyn seed 4: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 30 server 30; reported 30 30"
+  },
+  {
+   "name": "feddyn seed 5: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "feddyn 5 100 stop"
+  },
+  {
+   "name": "feddyn seed 5: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "feddyn seed 5: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "feddyn seed 5: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "34 rounds"
+  },
+  {
+   "name": "feddyn seed 5: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 31 server 34; reported 31 34"
+  },
+  {
+   "name": "prox50 seed 1: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "prox50 1 100 stop"
+  },
+  {
+   "name": "prox50 seed 1: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "prox50 seed 1: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "prox50 seed 1: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "81 rounds"
+  },
+  {
+   "name": "prox50 seed 1: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 81 server 81; reported 81 81"
+  },
+  {
+   "name": "prox50 seed 2: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "prox50 2 100 stop"
+  },
+  {
+   "name": "prox50 seed 2: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "prox50 seed 2: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "prox50 seed 2: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "89 rounds"
+  },
+  {
+   "name": "prox50 seed 2: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 89 server 89; reported 89 89"
+  },
+  {
+   "name": "prox50 seed 3: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "prox50 3 100 stop"
+  },
+  {
+   "name": "prox50 seed 3: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "prox50 seed 3: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "prox50 seed 3: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "85 rounds"
+  },
+  {
+   "name": "prox50 seed 3: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 85 server 85; reported 85 85"
+  },
+  {
+   "name": "prox50 seed 4: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "prox50 4 100 stop"
+  },
+  {
+   "name": "prox50 seed 4: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "prox50 seed 4: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "prox50 seed 4: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "84 rounds"
+  },
+  {
+   "name": "prox50 seed 4: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 84 server 84; reported 84 84"
+  },
+  {
+   "name": "prox50 seed 5: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "prox50 5 100 stop"
+  },
+  {
+   "name": "prox50 seed 5: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "prox50 seed 5: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "prox50 seed 5: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "86 rounds"
+  },
+  {
+   "name": "prox50 seed 5: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 86 server 86; reported 86 86"
+  },
+  {
+   "name": "fedavg seed 1: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "fedavg 1 150 stop"
+  },
+  {
+   "name": "fedavg seed 1: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "fedavg seed 1: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "fedavg seed 1: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "78 rounds"
+  },
+  {
+   "name": "fedavg seed 1: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 78 server 78; reported 78 78"
+  },
+  {
+   "name": "fedavg seed 2: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "fedavg 2 150 stop"
+  },
+  {
+   "name": "fedavg seed 2: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "fedavg seed 2: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "fedavg seed 2: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "73 rounds"
+  },
+  {
+   "name": "fedavg seed 2: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 73 server 73; reported 73 73"
+  },
+  {
+   "name": "fedavg seed 3: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "fedavg 3 150 stop"
+  },
+  {
+   "name": "fedavg seed 3: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "fedavg seed 3: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "fedavg seed 3: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "80 rounds"
+  },
+  {
+   "name": "fedavg seed 3: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 80 server 80; reported 80 80"
+  },
+  {
+   "name": "fedavg seed 4: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "fedavg 4 150 stop"
+  },
+  {
+   "name": "fedavg seed 4: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "fedavg seed 4: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "fedavg seed 4: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "71 rounds"
+  },
+  {
+   "name": "fedavg seed 4: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 71 server 71; reported 71 71"
+  },
+  {
+   "name": "fedavg seed 5: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "fedavg 5 150 stop"
+  },
+  {
+   "name": "fedavg seed 5: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "fedavg seed 5: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "fedavg seed 5: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "76 rounds"
+  },
+  {
+   "name": "fedavg seed 5: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 76 server 76; reported 76 76"
+  },
+  {
+   "name": "feddyn seed 2: receipt command matches method, seed, cap",
+   "ok": true,
+   "detail": "feddyn 2 100 stop"
+  },
+  {
+   "name": "feddyn seed 2: fedsim.py hash in receipt equals sealed hash",
+   "ok": true,
+   "detail": "['a070992ac12dd829a07e53b27286e95592fed5d534eddd9aec82fea04de4b8d4']"
+  },
+  {
+   "name": "feddyn seed 2: receipt stdout equals progress file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "feddyn seed 2: rounds 1..N contiguous, labels consistent",
+   "ok": true,
+   "detail": "29 rounds"
+  },
+  {
+   "name": "feddyn seed 2: recomputed R equals reported R",
+   "ok": true,
+   "detail": "recomputed avg 29 server 29; reported 29 29"
+  },
+  {
+   "name": "only feddyn seed 2 failed in the sealed run",
+   "ok": true,
+   "detail": "[('feddyn', 2)]"
+  },
+  {
+   "name": "seed 1: per-round active-client counts identical across methods",
+   "ok": true,
+   "detail": "first 34 rounds"
+  },
+  {
+   "name": "seed 2: per-round active-client counts identical across methods",
+   "ok": true,
+   "detail": "first 29 rounds"
+  },
+  {
+   "name": "seed 3: per-round active-client counts identical across methods",
+   "ok": true,
+   "detail": "first 40 rounds"
+  },
+  {
+   "name": "seed 4: per-round active-client counts identical across methods",
+   "ok": true,
+   "detail": "first 30 rounds"
+  },
+  {
+   "name": "seed 5: per-round active-client counts identical across methods",
+   "ok": true,
+   "detail": "first 34 rounds"
+  },
+  {
+   "name": "primary: D per seed matches report",
+   "ok": true,
+   "detail": "[48, 60, 45, 54, 55] vs [48, 60, 45, 54, 55]"
+  },
+  {
+   "name": "primary: censoring flags match report",
+   "ok": true,
+   "detail": "[False, False, False, False, False]"
+  },
+  {
+   "name": "primary: median, counts and sign-test p match report",
+   "ok": true,
+   "detail": "median 54, up 5, p 0.03125"
+  },
+  {
+   "name": "primary: verdict matches report",
+   "ok": true,
+   "detail": "recomputed supports; reported supports hypothesis (ablation slower on every seed)"
+  },
+  {
+   "name": "sealed_only: D per seed matches report",
+   "ok": true,
+   "detail": "[48, -12, 45, 54, 55] vs [48, -12, 45, 54, 55]"
+  },
+  {
+   "name": "sealed_only: censoring flags match report",
+   "ok": true,
+   "detail": "[False, True, False, False, False]"
+  },
+  {
+   "name": "sealed_only: median, counts and sign-test p match report",
+   "ok": true,
+   "detail": "median 48, up 4, p 0.1875"
+  },
+  {
+   "name": "sealed_only: verdict matches report",
+   "ok": true,
+   "detail": "recomputed inconclusive; reported inconclusive"
+  },
+  {
+   "name": "run record primary_result matches recomputation",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap rounds 4 and 5 in fedavg seed 1",
+   "rejected": true
+  },
+  {
+   "name": "score change: prox50 seed 3 round 61 accuracy set to 0.99",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop cohort seed 5",
+   "rejected": true
+  },
+  {
+   "name": "membership change: add development seed 0",
+   "rejected": true
+  },
+  {
+   "name": "label flip: swap feddyn and prox50 files for seed 4",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": [
+   48,
+   60,
+   45,
+   54,
+   55
+  ],
+  "median_D": 54,
+  "sign_test_p": 0.03125,
+  "verdict": "supports",
+  "sealed_only": {
+   "diffs": [
+    48,
+    -12,
+    45,
+    54,
+    55
+   ],
+   "median": 48,
+   "p": 0.1875,
+   "verdict": "inconclusive"
+  },
+  "R": {
+   "feddyn-seed1": 33,
+   "feddyn-seed2": 29,
+   "feddyn-seed3": 40,
+   "feddyn-seed4": 30,
+   "feddyn-seed5": 31,
+   "prox50-seed1": 81,
+   "prox50-seed2": 89,
+   "prox50-seed3": 85,
+   "prox50-seed4": 84,
+   "prox50-seed5": 86,
+   "fedavg-seed1": 78,
+   "fedavg-seed2": 73,
+   "fedavg-seed3": 80,
+   "fedavg-seed4": 71,
+   "fedavg-seed5": 76
+  },
+  "fedavg_minus_feddyn": [
+   45,
+   44,
+   40,
+   41,
+   45
+  ],
+  "feddyn_server_differs_on_seeds": [
+   1,
+   5
+  ]
+ }
+}

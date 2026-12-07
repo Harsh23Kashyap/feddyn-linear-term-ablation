@@ -1,0 +1,24 @@
+{
+ "n_seeds": 5,
+ "diffs_prox50_minus_feddyn": [
+  48,
+  60,
+  45,
+  54,
+  55
+ ],
+ "censored": [
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "median_diff": 54,
+ "n_slower_beyond_margin": 5,
+ "n_within_margin": 0,
+ "n_faster_beyond_margin": 0,
+ "sign_test_p_one_sided": 0.03125,
+ "margin": 8,
+ "verdict": "supports hypothesis (ablation slower on every seed)"
+}

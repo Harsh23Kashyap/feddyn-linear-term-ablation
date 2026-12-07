@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["feddyn-ablation-prefs"],
+  "steps": [
+    {"name": "choose seed 3", "actions": [{"click": "[data-seed='3']"}], "expect": [{"text": ["#summary", "Seed 3: FedDyn 40 rounds, prox50 85, FedAvg 80"]}]},
+    {"name": "choose seed 5 shows the server model difference", "actions": [{"click": "[data-seed='5']"}], "expect": [{"text": ["#summary", "FedDyn 31 rounds"]}, {"text": [".evidence", "34 rounds, average 31"]}]},
+    {"name": "open the seed 2 disclosure", "actions": [{"click": ".details details:nth-of-type(5) summary"}], "expect": [{"visible": ".details details:nth-of-type(5) p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

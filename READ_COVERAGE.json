@@ -1,0 +1,87 @@
+{
+  "paper": {
+    "title": "Federated Learning Based on Dynamic Regularization",
+    "version": "arXiv 2111.04263v2",
+    "url": "https://arxiv.org/abs/2111.04263",
+    "pdf_sha256": "cd184ec8854905152fd92b4996f74ccf8335aaf3158914d1ece2e7705f0238a8"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Method (Algorithm 1, Theorem 1, FedDyn vs SCAFFOLD)",
+    "3 Experiments (datasets, models, comparison metric, all four FL scenario paragraphs)",
+    "Table 1",
+    "Table 2",
+    "4 Conclusion",
+    "A.1 Experiment Details: Synthetic Data, Real Data, MNIST hyperparameters"
+  ],
+  "pages_total": 43,
+  "pages_read": 11,
+  "pages_skimmed": 32,
+  "figures_total": 19,
+  "figures_inspected": [
+    "Table 2 (MNIST rows, 10% participation, from LaTeX source and PDF page 9)",
+    "Table 1 (read, CIFAR only, not reproduced)"
+  ],
+  "code": {
+    "repo": "https://github.com/alpemreacar/FedDyn",
+    "commit": "48a19fac440ef079ce563da8e0c2896f8256fef9",
+    "license": "MIT",
+    "files_read": [
+      {
+        "path": "utils_dataset.py",
+        "lines": 60
+      },
+      {
+        "path": "utils_models.py",
+        "lines": 30
+      },
+      {
+        "path": "utils_methods.py",
+        "lines": 195
+      },
+      {
+        "path": "utils_general.py",
+        "lines": 60
+      },
+      {
+        "path": "README.md",
+        "lines": 40
+      },
+      {
+        "path": "requirements.txt",
+        "lines": 6
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "path": "pages 10-12",
+      "reason": "references, skimmed"
+    },
+    {
+      "path": "pages 15-43",
+      "reason": "extra tables, alpha sensitivity, FedSplit comparison, CIFAR and EMNIST figures, convergence proofs; skimmed, nothing claimed from them"
+    },
+    {
+      "path": "utils_methods.py train_SCAFFOLD, train_FedProx",
+      "reason": "baselines not reproduced"
+    },
+    {
+      "path": "utils_dataset.py Shakespeare and EMNIST loaders",
+      "reason": "datasets not used"
+    },
+    {
+      "path": "example_cifar_10.py, example_synthetic.py",
+      "reason": "not the reproduced path; MNIST driver will be written fresh"
+    }
+  ],
+  "open_questions": [
+    "Paper text says MNIST MLP hidden layers are '200 and 100'; appendix says 200 for MNIST and 100 for EMNIST-L; code uses 784-200-200-10. Follow the code.",
+    "Code reports test accuracy of the average of active-client models (avg_model), not the server model cld_model; which one Table 2 used is not stated.",
+    "Table 2 FedDyn MNIST 10% Dirichlet 0.3 uses alpha 0.01, lr 0.1, 50 epochs, lr decay 0.998, weight decay 1e-4, batch 50; FedAvg uses lr 0.1, 10 epochs. Number of seeds is not stated.",
+    "Code scales alpha per client by data share (alpha_coef / weight_list) and clips gradients at max_norm = 10 (utils_general.py line 8); neither is in Algorithm 1.",
+    "utils_libs.py imports the bundled LEAF utilities at module load; check they import cleanly on current Python before running."
+  ]
+}
